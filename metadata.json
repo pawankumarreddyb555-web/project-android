@@ -1,0 +1,6 @@
+{
+  "name": "Akshara-Deepa Tutor",
+  "description": "An offline self-study companion for 10th-grade (SSLC) students in rural India, with syllabus tracking, timed mock quizzes, spider charts, and GenAI hints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
